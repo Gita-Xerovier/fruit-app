@@ -1,0 +1,44 @@
+{
+  "fruits": [
+    {
+      "id": "0ea0",
+      "name": "Watermelon"
+    },
+    {
+      "id": "caaf",
+      "name": "Starfruit"
+    },
+    {
+      "id": "de71",
+      "name": "Tomato"
+    },
+    {
+      "id": "dcec",
+      "name": "Pomegrante"
+    },
+    {
+      "id": "06ff",
+      "name": "Orange"
+    },
+    {
+      "id": "3889",
+      "name": "Mango"
+    },
+    {
+      "name": "Avocado",
+      "id": "f7b8"
+    },
+    {
+      "id": "2956",
+      "name": "Kiwi"
+    },
+    {
+      "id": "a276",
+      "name": "Grapes"
+    },
+    {
+      "id": "18f2",
+      "name": "Melon"
+    }
+  ]
+}
